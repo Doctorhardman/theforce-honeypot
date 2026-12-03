@@ -1,0 +1,5 @@
+connections.jsonl
+__pycache__/
+*.py[cod]
+.venv/
+venv/
